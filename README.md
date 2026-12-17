@@ -10,4 +10,4 @@ Treat the site and video as public unless you have configured and verified restr
 
 ## Local preview
 
-Run `python3 -m http.server 8765 --bind 127.0.0.1` in this folder and open http://127.0.0.1:8765/.
+Use a static server with HTTP byte-range support for video seeking. Keep index.html and highlights.mp4 in the same directory.
