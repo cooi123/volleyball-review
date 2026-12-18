@@ -11,3 +11,7 @@ Treat the site and video as public unless you have configured and verified restr
 ## Local preview
 
 Use a static server with HTTP byte-range support for video seeking. Keep index.html and highlights.mp4 in the same directory.
+
+## Rally analysis
+
+[analysis/](https://cooi123.github.io/volleyball-review/analysis/) is a separate rally-by-rally breakdown of the full three-set match: outcomes, ball flight overlay with estimated heights, and per-player stats. Each set plays from its own clip (`set1.mp4`–`set3.mp4`, 960x540).
